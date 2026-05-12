@@ -1,0 +1,28 @@
+.article-list-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.4rem;
+}
+
+.article-list-label {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.article-list-count {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--color-muted);
+  letter-spacing: 0.12em;
+}
+
+/* One Article card per row; gap between cards */
+.article-grid {
+  display: grid;
+  gap: 1.15rem;
+}

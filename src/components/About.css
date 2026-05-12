@@ -1,0 +1,52 @@
+.about-sidebar {
+  position: sticky;
+  top: 2rem;
+  align-self: start;
+  background: var(--color-paper);
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.about-image-wrap {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: var(--color-ink);
+}
+
+/* <img alt="blog logo"> — accessible per spec */
+.about-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(15%);
+  transition: filter 0.35s ease, transform 0.4s ease;
+}
+
+.about-image:hover {
+  filter: grayscale(0%);
+  transform: scale(1.05);
+}
+
+.about-content {
+  padding: 1.4rem 1.4rem 1.5rem;
+}
+
+.about-heading {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 0.7rem;
+}
+
+/* `about` prop text */
+.about-text {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  line-height: 1.75;
+  color: var(--color-muted);
+}
