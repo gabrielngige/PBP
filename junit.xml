@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="27" failures="0" errors="0" time="0.189608827">
+    <testsuite name="src/App.test.jsx" timestamp="2026-05-14T08:18:17.291Z" hostname="HP-EliteBook-840-G6" tests="27" failures="0" errors="0" skipped="0" time="0.189608827">
+        <testcase classname="src/App.test.jsx" name="Header &gt; renders the blog name in an h1" time="0.063130881">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="Header &gt; renders inside a &lt;header&gt; element" time="0.003357211">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="Header &gt; updates when a different name prop is provided" time="0.010963998">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="About &gt; renders inside an &lt;aside&gt; element" time="0.00359441">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="About &gt; img src matches the image prop" time="0.006246938">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="About &gt; img has alt=&quot;blog logo&quot; for accessibility" time="0.002335065">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="About &gt; renders the about text in a &lt;p&gt;" time="0.00244615">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="About &gt; about text updates when prop changes" time="0.003612638">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="Article &gt; renders inside an &lt;article&gt; element" time="0.001942914">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="Article &gt; title renders in an h3" time="0.003769605">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="Article &gt; date renders inside a &lt;small&gt; element" time="0.002409998">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="Article &gt; preview renders in a &lt;p&gt;" time="0.001674532">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="Article &gt; title updates when prop changes" time="0.003532432">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="ArticleList &gt; renders inside a &lt;main&gt; element" time="0.00363604">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="ArticleList &gt; renders one Article per post in the array" time="0.008096833">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="ArticleList &gt; renders the correct title for each post" time="0.004238855">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="ArticleList &gt; shows article count in the header" time="0.003178025">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="ArticleList &gt; renders zero articles when posts array is empty" time="0.001516604">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="ArticleList &gt; shows &quot;0 articles&quot; count when posts is empty" time="0.001431013">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="ArticleList &gt; updates when posts prop changes" time="0.009611255">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="App (integration) &gt; renders a &lt;header&gt; for the site banner" time="0.00486168">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="App (integration) &gt; renders a &lt;main&gt; for the article feed" time="0.005605576">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="App (integration) &gt; renders an &lt;aside&gt; for the about sidebar" time="0.009428644">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="App (integration) &gt; renders the blog name in the h1" time="0.007134843">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="App (integration) &gt; renders at least one article" time="0.008831896">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="App (integration) &gt; about image has alt=&quot;blog logo&quot;" time="0.004536286">
+        </testcase>
+        <testcase classname="src/App.test.jsx" name="App (integration) &gt; renders a footer" time="0.004732901">
+        </testcase>
+    </testsuite>
+</testsuites>
