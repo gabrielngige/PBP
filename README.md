@@ -27,7 +27,7 @@ App
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/gabrielngige/Personal-Blog-Post
+git clone https://github.com/gabrielngige/blog-Site.git
 cd personal-blog
 
 # 2. Install dependencies
@@ -102,7 +102,7 @@ Editorial / literary aesthetic:
 
 ## Screenshots
 
-Run `npm run dev`, open the browser.
+![image of blog post](<Screenshot from 2026-05-14 10-49-20.png>)
 
 ---
 
